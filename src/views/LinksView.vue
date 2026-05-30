@@ -17,7 +17,7 @@ const links = [
     name: 'Youtube (Main account)'
   },
   {
-    url: 'https://www.youtube.com/@zephyr_ii',
+    url: 'https://www.youtube.com/@zephyrsnoww',
     name: 'Youtube (Gaming/misc account)'
   },
   {
@@ -25,7 +25,7 @@ const links = [
     name: 'Soundcloud (Main account)'
   },
   {
-    url: 'https://soundcloud.com/zephyr_ii',
+    url: 'https://soundcloud.com/zephyrsnoww',
     name: 'Soundcloud (Sketch account)'
   },
   {
